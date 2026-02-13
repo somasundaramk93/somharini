@@ -65,9 +65,9 @@ function typeLetter() {
 
 // Smooth Slideshow
 const images = [
-  "images/1000445121.webp",
-  "images/1000452429.jpg",
-  "images/1000452430.jpg"
+  "1000445121.webp",
+  "1000452429.jpg",
+  "1000452430.jpg"
 ];
 
 let index = 0;
@@ -115,3 +115,4 @@ function startExperience() {
   createHearts();
   fireworks();
 }
+
